@@ -7,3 +7,7 @@
 var input = ParseInput();
 Console.WriteLine(input.Calculate());
 ```
+
+4. Write a program to input 2 strings. Without using any library functions provided by C#, return the following information:
+- Is string #2 a substring of #1.
+- If string #2 a substring of #1, how many time it appear in #1.
