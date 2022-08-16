@@ -11,3 +11,11 @@ Console.WriteLine(input.Calculate());
 4. Write a program to input 2 strings. Without using any library functions provided by C#, return the following information:
 - Is string #2 a substring of #1.
 - If string #2 a substring of #1, how many time it appear in #1.
+
+5. Delacre 2 arrays:
+- The first array contains random integer numbers.
+- The second array contains random integer numbers not higher than the size of the first array
+Example: 
+int[] data = new int[12] { 1263, 345, 4596, 234, 456, 234, 456, 56, 324, 234, 456, 3234 };
+int[] occurances = new int[45] { 11, 6, 8, 3, 7... };
+Write a program to update the data for the first array based on the second array. The new value will be the sum of the original value and the position of all the iterators on the second array which have the value equal the the position of it.
